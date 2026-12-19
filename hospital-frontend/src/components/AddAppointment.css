@@ -1,0 +1,155 @@
+.add-appointment-container {
+  background: var(--white, #ffffff);
+  padding: 32px;
+  border-radius: 18px;
+  border: 1px solid var(--border, #e8edf5);
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+  margin-top: 25px;
+  margin-bottom: 30px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Form Heading */
+.appointment-form-heading {
+  margin-bottom: 30px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.appointment-form-heading h2 {
+  color: var(--navy, #172554);
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.appointment-form-heading p {
+  color: var(--text-muted, #64748b);
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Form Grid */
+.appointment-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.appointment-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.appointment-form-group label {
+  color: #334155;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.appointment-form-group input,
+.appointment-form-group select,
+.appointment-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: #f8fafc;
+  color: #334155;
+  font-family: inherit;
+  transition: all 0.25s ease;
+}
+
+.appointment-form-group input::placeholder,
+.appointment-form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+.appointment-form-group input:focus,
+.appointment-form-group select:focus,
+.appointment-form-group textarea:focus {
+  border-color: #3b82f6;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.appointment-form-group select {
+  cursor: pointer;
+}
+
+.appointment-form-group textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* Buttons */
+.add-appointment-container form button {
+  margin-top: 30px;
+  padding: 12px 23px;
+  background: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.15);
+}
+
+.add-appointment-container form button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.2);
+}
+
+.add-appointment-container form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Cancel Edit Button */
+.cancel-edit-btn {
+  margin-left: 12px;
+  background: #f1f5f9 !important;
+  color: #475569 !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: none !important;
+}
+
+.cancel-edit-btn:hover {
+  background: #e2e8f0 !important;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .add-appointment-container {
+    padding: 20px;
+  }
+
+  .appointment-form-heading h2 {
+    font-size: 21px;
+  }
+
+  .appointment-form-grid {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .add-appointment-container form button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .cancel-edit-btn {
+    margin-left: 0;
+  }
+}

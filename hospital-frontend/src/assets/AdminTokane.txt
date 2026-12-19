@@ -1,0 +1,28 @@
+admin tokene : eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkBtZWRpY2FyZS5jb20iLCJyb2xlIjoiQURNSU4iLCJpYXQiOjE3OTc0OTE5MzgsImV4cCI6MTc5NzU3ODMzOH0.v9SNtUIhjZCfFkOdFseEhSEN__30zJYQvSla6z2wZok
+
+{
+  "email": "admin@medicare.com",
+  "password": "Admin@123"
+}
+
+Receptionist token {
+  {
+  "message": "Login successful",
+  "id": 4,
+  "name": "Priya Sharma",
+  "email": "priya.sharma@medicare.com",
+  "role": "RECEPTIONIST",
+  "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwcml5YS5zaGFybWFAbWVkaWNhcmUuY29tIiwicm9sZSI6IlJFQ0VQVElPTklTVCIsImlhdCI6MTc5NzQ5Nzc3NywiZXhwIjoxNzk3NTg0MTc3fQ.4SM1-5WmO6w_2HCmKMiZkmUckGygWBb_VWahh8IjtSs"
+}
+}
+
+Doctor token {
+  {
+  "message": "Login successful",
+  "id": 3,
+  "name": "Dr.Sumit patil",
+  "email": "sumitpatil@medicare.com",
+  "role": "DOCTOR",
+  "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzdW1pdHBhdGlsQG1lZGljYXJlLmNvbSIsInJvbGUiOiJET0NUT1IiLCJpYXQiOjE3OTc0OTc5MDMsImV4cCI6MTc5NzU4NDMwM30.5_rUufskN8zuqt-E98bInjZ20Fi7iC4ltYzdoHdl4CI"
+}
+}

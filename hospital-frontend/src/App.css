@@ -1,0 +1,674 @@
+/* ==============================
+   GLOBAL STYLES
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #3159c9;
+  --navy: #142744;
+  --text-dark: #172b49;
+  --text-muted: #718096;
+  --background: #f5f7fc;
+  --white: #ffffff;
+  --border: #e6ebf3;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: var(--background);
+  color: #334155;
+}
+
+/* ==============================
+   MAIN LAYOUT
+================================ */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+/* ==============================
+   SIDEBAR
+================================ */
+.sidebar {
+  width: 185px;
+  min-width: 185px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 12px;
+  background: #142744;
+  color: white;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 5px 8px;
+  margin-bottom: 43px;
+}
+
+.sidebar-logo .logo-icon {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #315bd1;
+  border-radius: 9px;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.sidebar-logo h2 {
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.sidebar-logo small {
+  display: block;
+  font-size: 6px;
+  letter-spacing: 0.8px;
+  color: #a9b8d0;
+  margin-top: 3px;
+}
+
+.menu-heading {
+  color: #94a7c1;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin: 0 0 12px 10px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 10px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.sidebar a span {
+  font-size: 15px;
+  width: 15px;
+  text-align: center;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.sidebar a.active {
+  background: #31558f;
+  color: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* User information */
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: auto;
+  padding: 11px 8px;
+  background: #203957;
+  border: 1px solid #314a69;
+  border-radius: 9px;
+}
+
+.user-icon {
+  width: 29px;
+  height: 29px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #304e7a;
+  border-radius: 7px;
+}
+
+.sidebar-user strong {
+  display: block;
+  font-size: 10px;
+  color: white;
+}
+
+.sidebar-user small {
+  display: block;
+  margin-top: 3px;
+  font-size: 9px;
+  color: #b9c7d9;
+}
+
+.logout-btn {
+  margin-top: 9px;
+  padding: 9px;
+  background: transparent;
+  border: 1px solid #38516d;
+  border-radius: 8px;
+  color: #cbd5e1;
+  text-align: left;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.logout-btn:hover {
+  background: #a83232;
+  color: white;
+}
+
+.logout-btn span {
+  margin-right: 7px;
+}
+
+/* ==============================
+   MAIN CONTENT
+================================ */
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 0 23px 25px;
+}
+
+/* ==============================
+   TOP BAR
+================================ */
+.top-bar {
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 17px;
+}
+
+.breadcrumb {
+  color: #718096;
+  font-size: 11px;
+}
+
+.breadcrumb span {
+  margin: 0 9px;
+  color: #94a3b8;
+}
+
+.breadcrumb strong {
+  color: #25364e;
+}
+
+.workspace-badge {
+  padding: 7px 11px;
+  border: 1px solid #e5eaf3;
+  background: white;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #3159a8;
+}
+
+/* ==============================
+   WELCOME BANNER
+================================ */
+.welcome-banner {
+  min-height: 112px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background: linear-gradient(110deg, #e8efff, #f0f4ff);
+  border: 1px solid #e4eafa;
+  border-radius: 13px;
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+}
+
+.section-eyebrow {
+  color: #3159b6;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.welcome-content h1 {
+  margin: 6px 0;
+  color: #172b49;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.welcome-content p {
+  color: #718096;
+  font-size: 11px;
+}
+
+.welcome-decoration {
+  position: absolute;
+  left: 57%;
+  top: 3px;
+  color: rgba(75, 110, 190, 0.15);
+  font-size: 85px;
+  font-weight: 300;
+}
+
+.dashboard-date {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px;
+  background: white;
+  border: 1px solid #e6ebf4;
+  border-radius: 10px;
+  min-width: 145px;
+}
+
+.date-icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #edf2ff;
+  border-radius: 8px;
+  color: #3159c9;
+  font-size: 17px;
+}
+
+.dashboard-date span {
+  display: block;
+  font-size: 9px;
+  color: #718096;
+}
+
+.dashboard-date h3 {
+  margin-top: 3px;
+  color: #243650;
+  font-size: 11px;
+}
+
+/* ==============================
+   STATISTICS
+================================ */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin: 15px 0 19px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 68px;
+  padding: 12px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  transition: 0.25s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(30, 50, 90, 0.07);
+}
+
+.stat-icon {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  font-size: 18px;
+}
+
+.patient-card .stat-icon {
+  background: #edf2ff;
+  color: #3159c9;
+}
+
+.doctor-card .stat-icon {
+  background: #e3f7f2;
+  color: #16836d;
+}
+
+.appointment-card .stat-icon {
+  background: #f0eaff;
+  color: #7552b5;
+}
+
+.today-card .stat-icon {
+  background: #edf4ff;
+  color: #3159c9;
+}
+
+.stat-card h3 {
+  color: #718096;
+  font-size: 9px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.stat-card h2 {
+  color: #1e2d45;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+/* ==============================
+   APPOINTMENT SCHEDULE
+================================ */
+.schedule-section {
+  margin-top: 15px;
+}
+
+.schedule-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.schedule-heading h2 {
+  color: #1e2d45;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.schedule-heading p {
+  margin-top: 4px;
+  color: #7b8799;
+  font-size: 10px;
+}
+
+.view-all-btn {
+  padding: 8px 11px;
+  background: white;
+  color: #3159a8;
+  border: 1px solid #e4eaf2;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.view-all-btn:hover {
+  background: #edf2ff;
+}
+
+/* Appointment cards */
+.schedule-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 13px;
+  margin-bottom: 10px;
+}
+
+.schedule-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 11px;
+}
+
+.schedule-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.schedule-icon {
+  width: 29px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf2ff;
+  color: #3159c9;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.upcoming-icon {
+  background: #f0edff;
+  color: #7157b7;
+}
+
+.schedule-title h3 {
+  color: #263750;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.schedule-title p {
+  margin-top: 3px;
+  font-size: 9px;
+  color: #8490a2;
+}
+
+.visit-count {
+  padding: 5px 9px;
+  border-radius: 15px;
+  background: #f2f5f9;
+  color: #64748b;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+/* ==============================
+   SCHEDULE TABLES
+================================ */
+.schedule-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.schedule-table-wrapper table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+}
+
+.schedule-table-wrapper th {
+  padding: 8px;
+  background: #f1f4f9;
+  color: #64748b;
+  font-size: 8px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.schedule-table-wrapper th:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.schedule-table-wrapper th:last-child {
+  border-radius: 0 6px 6px 0;
+}
+
+.schedule-table-wrapper td {
+  padding: 13px 9px;
+  border-bottom: 1px solid #edf0f5;
+  color: #64748b;
+  font-size: 10px;
+}
+
+.schedule-table-wrapper tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.schedule-table-wrapper tbody tr:hover {
+  background: #f8faff;
+}
+
+.schedule-table-wrapper td:first-child {
+  color: #25354d;
+  font-weight: 650;
+}
+
+.appointment-time {
+  color: #25354d !important;
+  font-weight: 700;
+}
+
+.table-subtext {
+  display: block;
+  margin-top: 3px;
+  font-size: 9px;
+  color: #8793a5;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 22px !important;
+  color: #94a3b8 !important;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 15px;
+  font-size: 9px;
+  font-weight: 650;
+  background: #edf2ff;
+  color: #3159b6;
+}
+
+.status-badge.confirmed,
+.status-badge.completed {
+  background: #e6f6ee;
+  color: #25805a;
+}
+
+.status-badge.pending {
+  background: #fff5df;
+  color: #a66b16;
+}
+
+.status-badge.scheduled {
+  background: #edf2ff;
+  color: #3159b6;
+}
+
+.status-badge.cancelled {
+  background: #feecec;
+  color: #c04444;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 1050px) {
+  .stats-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+  }
+
+  .sidebar-logo {
+    margin-bottom: 20px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sidebar-user {
+    margin-top: 15px;
+  }
+
+  .logout-btn {
+    margin-top: 10px;
+  }
+
+  .main-content {
+    padding: 0 13px 20px;
+  }
+
+  .welcome-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .welcome-decoration {
+    display: none;
+  }
+
+  .dashboard-date {
+    width: fit-content;
+  }
+
+  .schedule-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 450px) {
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+
+  .top-bar {
+    flex-wrap: wrap;
+    padding: 12px 0;
+  }
+
+  .welcome-content h1 {
+    font-size: 21px;
+  }
+
+  .schedule-card {
+    padding: 10px;
+  }
+}
